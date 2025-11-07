@@ -1,0 +1,39 @@
+@font-face {
+  font-family: "OngleipParkDahyeon";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/2411-3@1.0/Ownglyph_ParkDaHyun.woff2")
+    format("woff2");
+  font-weight: normal;
+  font-display: swap;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "OngleipParkDahyeon";
+}
+
+.header,
+.footer {
+  /* . =class같은 것 */
+  background-color: #333;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.main {
+  display: flex;
+}
+
+.sidebar {
+  width: 25%;
+  text-align: center;
+  background-color: deepskyblue;
+  padding: 20px;
+}
+
+.content {
+  background-color: gold;
+  padding: 20px;
+  flex: 1;
+}

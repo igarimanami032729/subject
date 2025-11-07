@@ -1,0 +1,113 @@
+@font-face {
+  font-family: "Crooked";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2307-2@1.0/CROOKED.woff2")
+    format("woff2");
+  font-weight: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "OgRenaissanceSecret";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2312-1@1.1/OG_Renaissance_Secret-Rg.woff2")
+    format("woff2");
+  font-weight: normal;
+  font-display: swap;
+}
+
+html,
+body {
+  height: 100%;
+  background: url(../images/paper-6694141_1280.jpg) no-repeat center center
+    fixed;
+  background-size: cover;
+  font-family: "Crooked";
+  overflow: hidden;
+}
+
+.contact_header h1 {
+  font-family: "Crooked";
+  font-size: 2.9em;
+  text-align: center;
+  margin-top: 0.6em;
+}
+
+.intro {
+  position: static;
+  margin-top: 0.2em;
+  text-align: center;
+}
+
+.intro-content p {
+  font-size: 1.3em;
+  font-family: "OgRenaissanceSecret";
+  color: #070707;
+  margin: 0%;
+}
+
+/* 편지지 이미지 */
+.image {
+  width: 472px;
+  height: auto;
+  border-radius: 10px;
+  margin: 1rem auto;
+  display: block;
+  position: relative;
+  z-index: 1; /* 편지지 이미지가 배경 위에 */
+}
+
+/* 헤드위그 이미지 */
+.owl {
+  position: absolute;
+  width: 250px;
+  height: auto;
+  bottom: -22px;
+  left: calc(50% - 300px);
+  z-index: 2; /* 편지지 위로 */
+}
+
+/* 편지지 텍스트 */
+.letter-text {
+  position: absolute;
+  top: 100px; /* 편지지 안에서 글씨 내려오게 */
+  left: 50%;
+  transform: translateX(-50%);
+  width: 40%;
+  text-align: left;
+  font-family: "OgRenaissanceSecret";
+  font-size: 1.1em;
+  line-height: 1.6em;
+  color: #000;
+  z-index: 2; /* 편지지보다 위 */
+}
+
+.letter-text ul {
+  list-style: none;
+  padding: 0;
+  margin: 167px;
+  margin-top: 257px;
+  font-size: 1.3em;
+  font-weight: bold;
+}
+
+.letter-text ul > li {
+  margin-bottom: 1rem;
+}
+
+hr {
+  border: #a3933f solid 1px;
+}
+
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 5rem;
+}
+
+.sub-title {
+  padding: 2rem;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}

@@ -1,0 +1,93 @@
+@font-face {
+  font-family: "Crooked";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2307-2@1.0/CROOKED.woff2")
+    format("woff2");
+  font-weight: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "OgRenaissanceSecret";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2312-1@1.1/OG_Renaissance_Secret-Rg.woff2")
+    format("woff2");
+  font-weight: normal;
+  font-display: swap;
+}
+
+html,
+body {
+  height: 100%;
+  background: url(../images/KakaoTalk_20251106_004339276.jpg) no-repeat center
+    center fixed;
+  background-size: cover;
+  font-family: "Crooked";
+  overflow: hidden;
+}
+
+.main-header {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  background: rgba(0, 0, 0, 0.45); /* 검정 + 45% 투명도 */
+  padding: 50px 80px; /* 박스 안 여백 */
+  border-radius: 25px; /* 둥근 모서리 */
+  box-shadow: 0 0 30px rgba(216, 203, 203, 0.5); /* 살짝 그림자 */
+  min-width: 50rem;
+}
+
+.main-header h1 {
+  font-family: "Crooked";
+  font-size: 3.5em;
+  color: #d4af37;
+  text-shadow: 0 0 15px #000, 0 0 20px #d4af37;
+  margin-bottom: 50px;
+}
+
+.intro {
+  position: absolute;
+  top: 76%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.intro-content p {
+  font-size: 1.3em;
+  font-family: "OgRenaissanceSecret";
+  color: #faf7f7;
+  margin-bottom: 25px;
+}
+
+.enter-btn {
+  background-color: #3b2f2f;
+  color: #f9e7b9;
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  border: 2px solid #d4af37;
+  cursor: pointer;
+}
+
+.enter-btn:hover {
+  background-color: #d4af37;
+  color: #2b1b1b;
+  transform: scale(1.1);
+  box-shadow: 0 0 20px gold;
+}
+
+footer {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  color: #c9b37e;
+  padding: 10px 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  border-top: 1px solid rgba(212, 175, 55, 0.4);
+  font-size: 1.7em;
+}

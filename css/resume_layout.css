@@ -1,0 +1,95 @@
+/* ----------- resume */
+
+@font-face {
+  font-family: "Crooked";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2307-2@1.0/CROOKED.woff2")
+    format("woff2");
+  font-weight: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "OgRenaissanceSecret";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2312-1@1.1/OG_Renaissance_Secret-Rg.woff2")
+    format("woff2");
+  font-weight: normal;
+  font-display: swap;
+}
+
+html,
+body {
+  height: 100%;
+  background: url(../images/paper-6694141_1280.jpg) no-repeat center center
+    fixed;
+  background-size: cover;
+  font-family: "Crooked";
+  overflow: hidden;
+}
+
+.resume_header h1 {
+  font-family: "Crooked";
+  font-size: 2.9em;
+  text-align: center;
+  margin-top: 0.6em;
+}
+
+.intro {
+  position: static;
+  margin-top: 0.2em;
+  text-align: center;
+}
+
+.intro-content p {
+  font-size: 1.3em;
+  font-family: "OgRenaissanceSecret";
+  color: #070707;
+  margin: 0%;
+}
+
+.image {
+  width: 300px;
+  height: auto;
+  border-radius: 10px;
+  margin-top: 8rem;
+  z-index: 1;
+  position: relative;
+}
+
+.right-div,
+.lower-div {
+  font-family: "OgRenaissanceSecret";
+  font-size: 1.8em;
+  line-height: 1.5;
+  margin-top: 3rem;
+}
+
+hr {
+  border: #a3933f solid 1px;
+}
+
+.center-harry {
+  max-width: 800px;
+  justify-self: center;
+  position: absolute;
+}
+
+.footprint {
+  justify-self: center;
+  top: -486px;
+  position: relative;
+}
+
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 5rem;
+}
+
+.sub-title {
+  padding: 2rem;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}
